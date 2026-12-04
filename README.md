@@ -1,7 +1,7 @@
-# strIDEterm Homebrew tap
+# jstradej Homebrew tap
 
 ```sh
-brew install --cask jstradej/strideterm/strideterm
+brew install --cask jstradej/tap/strideterm
 ```
 
 The cask installs the signed and notarized macOS build from the
