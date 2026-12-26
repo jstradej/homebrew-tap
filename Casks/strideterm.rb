@@ -1,9 +1,9 @@
 cask "strideterm" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.6.3"
-  sha256 arm:   "fb20ee3c8e92224f6cc5e069da2f43cf102a3578809edac0121f280b448835f4",
-         intel: "c758509cd4d1ba7155918a9c317d0125ed7096ff7fbea3aec324aa6fee12ca78"
+  version "3.7.0"
+  sha256 arm:   "38556637c5e5e2ea5bcc90d51ffc7d5899f1360f8fcc2a6412f7d20ab7216933",
+         intel: "67e98fe780e4fb53ae2ac7e8a432bdb78718fcaf6a87cafacd85ceceab54e971"
 
   url "https://github.com/jstradej/strideterm/releases/download/v#{version}/strIDEterm-#{version}-mac-#{arch}.dmg"
   name "strIDEterm"
